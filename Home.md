@@ -1,5 +1,1 @@
-Welcome to the dwire-debug wiki!
-
-Simple Hardware
-
-![ATtiny45 connected to F232R UART](https://github.com/dcwbrown/dwire-debug/master/simple-hardware.jpg)
+![Simple out of circuit hardware](https://github.com/dcwbrown/dwire-debug/blob/master/simple-hardware.jpg)
